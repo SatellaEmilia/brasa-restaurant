@@ -1,4 +1,4 @@
-:HL["/brasa-restaurant/_next/static/chunks/14cw5zne4zn7j.css","style"]
+:HL["/brasa-restaurant/_next/static/chunks/43kglyrqzp5q7.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"efN2T0KC18ELTDa2gTX5p","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ShJjB0T8-T66IZEqvI2ui","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
