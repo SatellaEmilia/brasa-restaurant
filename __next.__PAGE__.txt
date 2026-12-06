@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/brasa-restaurant/_next/static/chunks/3kd0gwfm-w7nu.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+8:"/brasa-restaurant/_next/static/chunks/0-krlp38lkfn4.js"
+9:"/brasa-restaurant/_next/static/chunks/264yyi-nfq9an.js"
+a:I[49028,["$2","$8","$9"],"Header"]
+b:I[85437,["$2","$8","$9"],"Image"]
+c:I[71635,["$2","$8","$9"],"ScrollEffects"]
+d:I[69320,["$2","$8","$9"],"default"]
+e:I[80981,["$2","$8","$9"],"FlavorSection"]
+f:I[45658,["$2","$8","$9"],"Ingredients"]
+10:"RestaurantFooter"
+11:I[45658,["$2","$8","$9"],"$10"]
+12:"ReservationDialog"
+13:I[45658,["$2","$8","$9"],"$12"]
+14:I[97367,["$2"],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$2"],"$1a"]
+1c:I[27201,["$2"],"IconMark"]
+:HL["/brasa-restaurant/_next/static/chunks/14cw5zne4zn7j.css","style"]
+:HL["/brasa-restaurant/_next/static/chunks/2vhet5tiir9po.css","style"]
+6:X
+7:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to content"}],["$","div",null,{"className":"scroll-progress","aria-hidden":"true","children":["$","div",null,{"className":"scroll-progress__fill"}]}],["$","div",null,{"id":"top","className":"hero-scene","data-hero-scene":true,"children":["$","section",null,{"className":"hero film-grain","aria-labelledby":"hero-title","children":[["$","$La",null,{}],["$","div",null,{"className":"page-shell hero__layout","children":[["$","div",null,{"className":"hero__copy","children":[["$","div",null,{"data-hero-type":true,"children":[["$","p",null,{"className":"section-label hero__label","children":[["$","span",null,{}],"Wood-fired dining"]}],["$","h1",null,{"id":"hero-title","children":["An evening",["$","br",null,{}],["$","em",null,{"children":"by the fire."}]]}],["$","p",null,{"className":"hero__intro","children":"A kitchen with Latin roots. Oak-fired plates, toasted chiles, and a bright finish of herbs and citrus."}]]}],["$","a",null,{"className":"hero__button action-button","href":"#menu","children":["Explore the menu ",["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":17,"height":17,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":1.5,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-right","aria-hidden":"true","children":[["$","path","1ays0h",{"d":"M5 12h14"}],["$","path","xquz4c",{"d":"m12 5 7 7-7 7"}],"$undefined"]}]]}]]}],["$","figure",null,{"className":"hero__figure","data-hero-frame":true,"children":[["$","div",null,{"className":"hero-visual","children":[["$","div",null,{"className":"hero-visual__photo","data-hero-photo":true,"children":["$","$Lb",null,{"src":"/brasa-restaurant/images/brasa-hero-evening.webp","alt":"Sliced skirt steak with chimichurri and grilled lime on a charcoal ceramic plate","fill":true,"preload":true,"sizes":"(max-width: 720px) 90vw, 54vw"}]}],["$","div",null,{"className":"hero-visual__shade","data-hero-shade":true,"aria-hidden":"true"}]]}],["$","figcaption",null,{"className":"hero__caption","children":["Wood-fired skirt steak ",["$","span",null,{"aria-hidden":"true"}]," Chimichurri & grilled lime"]}]]}]]}],["$","$Lc",null,{}]]}]}],["$","main",null,{"id":"main-content","className":"site-content","tabIndex":-1,"children":[["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}]]}],["$","$L11",null,{}],["$","$L13",null,{}]],[["$","link","0",{"rel":"stylesheet","href":"/brasa-restaurant/_next/static/chunks/2vhet5tiir9po.css","precedence":"next"}],["$","script","script-0",{"src":"/brasa-restaurant/_next/static/chunks/0-krlp38lkfn4.js","async":true}],["$","script","script-1",{"src":"/brasa-restaurant/_next/static/chunks/264yyi-nfq9an.js","async":true}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$6"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/brasa-restaurant/_next/static/chunks/14cw5zne4zn7j.css","precedence":"next"}],["$","script","script-0",{"src":"/brasa-restaurant/_next/static/chunks/3kd0gwfm-w7nu.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"BRASA | Wood-Fired Dining"}],["$","meta","1",{"name":"description","content":"A wood-fired kitchen with Latin roots. Explore BRASA’s signature dishes, flavors, and ingredients."}],["$","link","2",{"rel":"icon","href":"/brasa-restaurant/icon.svg?icon.37zq6oqtndcnj.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1c","3",{}]]}]}],null]}],null]}],"p":"$@1d","v":null,"s":"$6"}},"u":"$@1e","b":"efN2T0KC18ELTDa2gTX5p"}
+16:null
+6:300
+1e:true
+6:C
+5:"$undefined"
+1d:"$undefined"
+17:"$undefined"
